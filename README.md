@@ -621,3 +621,47 @@ The Week 5 technical report is located at:
 ```text
 analysis/week5_report.md
 ```
+
+## Week 13 - Advanced Data Structures
+
+The Week 13 project is located in `AdvancedDataStructures/`.
+
+Implemented topics include:
+
+- Segment Trees with range sum, minimum, maximum, and lazy propagation
+- Fenwick Trees for prefix and range sums
+- Persistent Segment Trees with immutable historical versions
+- Packed BitVectors and rank/select indexing
+- Wavelet Trees for compressed sequence queries
+- Cache-oblivious matrix multiplication and transpose
+- van Emde Boas tree layouts and simulated cache locality
+
+Applications include:
+
+- Range Query Engine
+- Persistent Version Control
+- DNA Sequence Index
+
+The project includes 239 automated tests and benchmark comparisons for query performance, persistent structural overhead, succinct indexes, Wavelet Tree storage, matrix operations, and cache locality.
+
+Run the Week 13 tests with:
+
+```powershell
+python -m pytest .\AdvancedDataStructures\tests -q
+```
+
+Run the demonstration with:
+
+```powershell
+python -m AdvancedDataStructures.examples.demo
+```
+
+Run the benchmarks with:
+
+```powershell
+python -m AdvancedDataStructures.advds.benchmarks.performance
+```
+
+The full report is available at:
+
+`AdvancedDataStructures/docs/chapter12_report.md`
