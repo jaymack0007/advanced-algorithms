@@ -665,3 +665,35 @@ python -m AdvancedDataStructures.advds.benchmarks.performance
 The full report is available at:
 
 `AdvancedDataStructures/docs/chapter12_report.md`
+
+## Week 14 - Final Capstone Project Launch
+
+**Project:** Adaptive Retrieval Optimization for Large Language Models
+
+The capstone project is located in FinalProject/.
+
+The initial prototype investigates exact nearest-neighbor search, locality-sensitive hashing (LSH), and proposed adaptive hybrid retrieval for AI systems.
+
+Implemented components include:
+
+- Reproducible synthetic dataset generation
+- Vector normalization and cosine similarity
+- Exact nearest-neighbor search
+- Random hyperplane locality-sensitive hashing
+- Retrieval comparison and logging
+- 105 passing automated tests
+- 2,400 timed retrieval operations
+- Preliminary performance benchmarks
+- Experimental Jupyter notebook
+- 11-page technical proposal
+- Ten academic and industry references
+
+### Project Documentation
+
+- [Project README](FinalProject/README.md)
+- [Technical Proposal](FinalProject/docs/proposal.pdf)
+- [Research Bibliography](FinalProject/docs/references.bib)
+- [Experimental Notebook](FinalProject/analysis/experiments.ipynb)
+- [Benchmark Results](FinalProject/results/initial_benchmark_results.csv)
+
+Adaptive hybrid retrieval and real-world dataset evaluation are planned for Week 15.

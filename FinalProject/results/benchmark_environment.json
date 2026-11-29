@@ -1,0 +1,26 @@
+{
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+    "logical_cpu_count": 4,
+    "python_version": "3.14.5",
+    "numpy_version": "2.5.4",
+    "matplotlib_version": "3.11.2",
+    "openblas_threads": null,
+    "mkl_threads": null,
+    "omp_threads": null,
+    "dataset_sizes": [
+        100,
+        1000,
+        5000,
+        10000
+    ],
+    "dimensions": 128,
+    "queries": 100,
+    "repetitions": 3,
+    "top_k": 5,
+    "seed": 42,
+    "lsh_tables": 8,
+    "lsh_bits": 8,
+    "dataset_type": "Independent Gaussian vectors",
+    "storage_note": "Estimated numeric index storage only; excludes Python object overhead."
+}
